@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #eaeaea;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+header button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+section {
+  padding: 50px 0;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.skills-grid span {
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+}
+
+body.dark .skills-grid span {
+  background: #1e1e1e;
+}
+
+.project {
+  margin-bottom: 20px;
+}
+
+a {
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #ddd;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 60px 20px;
+  }
+}
